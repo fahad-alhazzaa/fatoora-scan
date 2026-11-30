@@ -1,0 +1,1 @@
+"""Fatoora Scan: invoice intelligence."""

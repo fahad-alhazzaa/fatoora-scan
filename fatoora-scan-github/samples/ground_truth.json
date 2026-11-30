@@ -1,0 +1,89 @@
+{
+  "invoice_1_valid.png": {
+    "vendor_name": "Al Noor Office Supplies Co.",
+    "vendor_vat_number": "300123456700003",
+    "invoice_number": "INV-2026-0481",
+    "invoice_date": "2026-11-18",
+    "currency": "SAR",
+    "buyer_name": "Fahad Trading Est.",
+    "buyer_vat_number": "310987654300003",
+    "lines": [
+      {
+        "description": "A4 Paper (box of 5 reams)",
+        "quantity": 10,
+        "unit_price": 95.0,
+        "vat_rate": 15,
+        "line_total": 950.0
+      },
+      {
+        "description": "HP 305 Ink Cartridge",
+        "quantity": 4,
+        "unit_price": 120.0,
+        "vat_rate": 15,
+        "line_total": 480.0
+      },
+      {
+        "description": "Office Chair",
+        "quantity": 2,
+        "unit_price": 650.0,
+        "vat_rate": 15,
+        "line_total": 1300.0
+      }
+    ],
+    "subtotal": 2730.0,
+    "vat_amount": 409.5,
+    "total": 3139.5,
+    "confidence_notes": null
+  },
+  "invoice_2_math_error.png": {
+    "vendor_name": "Riyadh Tech Solutions",
+    "vendor_vat_number": "302468135790003",
+    "invoice_number": "RTS-7731",
+    "invoice_date": "2026-11-22",
+    "currency": "SAR",
+    "buyer_name": "Fahad Trading Est.",
+    "buyer_vat_number": "310987654300003",
+    "lines": [
+      {
+        "description": "Network switch 24-port",
+        "quantity": 1,
+        "unit_price": 850.0,
+        "vat_rate": 15,
+        "line_total": 850.0
+      },
+      {
+        "description": "Installation service",
+        "quantity": 1,
+        "unit_price": 300.0,
+        "vat_rate": 15,
+        "line_total": 300.0
+      }
+    ],
+    "subtotal": 1150.0,
+    "vat_amount": 172.5,
+    "total": 1372.5,
+    "confidence_notes": null
+  },
+  "invoice_3_bad_vat_number.png": {
+    "vendor_name": "Desert Rose Catering",
+    "vendor_vat_number": "30055512340003",
+    "invoice_number": "DRC-0092",
+    "invoice_date": "2026-11-25",
+    "currency": "SAR",
+    "buyer_name": null,
+    "buyer_vat_number": null,
+    "lines": [
+      {
+        "description": "Lunch buffet (25 persons)",
+        "quantity": 25,
+        "unit_price": 48.0,
+        "vat_rate": 15,
+        "line_total": 1200.0
+      }
+    ],
+    "subtotal": 1200.0,
+    "vat_amount": 180.0,
+    "total": 1380.0,
+    "confidence_notes": null
+  }
+}
